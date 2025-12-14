@@ -1,2 +1,3 @@
-oreHead(head, 100);
-    // printDLL(head);
+";
+    // for(int x: ds) cout << x << ", ";
+    // cout << ": ";
